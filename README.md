@@ -3,7 +3,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxboltnew.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/bolt-new-clone/)
 [![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/bolt-new-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/bolt-new-clone/#included)
 
 **MXBoltNew** is a production-ready, white-label Bolt New clone: a complete AI platform with chat, generation, retrieval, and admin console — delivered with **100% source code ownership** in **6 working days**.
 
@@ -80,10 +80,10 @@ Custom AI platforms run $100k–$500k and 4–9 months. A proven white-label bas
 ## 📚 Resources
 
 - 📖 [Bolt New Clone — Full Solution Page](https://miracuves.com/bolt-new-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does an AI Platform Cost in 2026?](https://miracuves.com/bolt-new-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Bolt New Clone Script in 2026](https://miracuves.com/bolt-new-clone/blog/) features, pricing & launch guide
-- 🧠 [Multi-Model Routing: How AI Products Cut Inference Cost](https://miracuves.com/bolt-new-clone/blog/) routing, budgeting, fallback
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/bolt-new-clone/facts/) every claim we make, verified
+- 💰 [How Much Does an AI Platform Cost in 2026?](https://miracuves.com/bolt-new-clone#features) pricing breakdown & what's included
+- 📝 [Best Bolt New Clone Script in 2026](https://miracuves.com/bolt-new-clone#features) features, pricing & launch guide
+- 🧠 [Multi-Model Routing: How AI Products Cut Inference Cost](https://miracuves.com/bolt-new-clone#features) routing, budgeting, fallback
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/bolt-new-clone#faq) every claim we make, verified
 
 ## 🏢 About Miracuves
 
